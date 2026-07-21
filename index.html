@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026학년도 1학기 학교교육과정운영 평가 협의회 회의록</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --bg-color: #f8f9fa;
+            --border-color: #dee2e6;
+            --point-color: #16a085;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: var(--bg-color);
+            padding: 20px 10px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+            word-break: keep-all;
+            border-bottom: 3px solid var(--point-color);
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            color: var(--secondary-color);
+            margin: 35px 0 15px 0;
+            font-size: 1.3rem;
+            border-left: 5px solid var(--point-color);
+            padding-left: 10px;
+        }
+
+        /* 기본 개요 테이블 */
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+
+        .info-table th, .info-table td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: left;
+        }
+
+        .info-table th {
+            background-color: #e9ecef;
+            color: var(--primary-color);
+            width: 20%;
+            font-weight: bold;
+        }
+
+        /* 협의 내용 리스트 */
+        .content-list {
+            list-style-type: none;
+            background: #f1f3f5;
+            padding: 20px;
+            border-radius: 6px;
+            margin-bottom: 30px;
+        }
+
+        .content-list li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 12px;
+            white-space: pre-line;
+            word-break: keep-all;
+        }
+
+        .content-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--point-color);
+            font-weight: bold;
+        }
+
+        /* 부서별 테이블 */
+        .main-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 0.95rem;
+        }
+
+        .main-table th, .main-table td {
+            border: 1px solid var(--border-color);
+            padding: 12px 10px;
+            vertical-align: top;
+            text-align: left;
+            white-space: pre-line;
+            word-break: keep-all;
+        }
+
+        .main-table th {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .main-table tr:nth-child(even) {
+            background-color: #fdfdfd;
+        }
+
+        .dept-name {
+            font-weight: bold;
+            background-color: #f8f9fa;
+            text-align: center !important;
+            vertical-align: middle;
+            color: var(--secondary-color);
+            width: 12%;
+        }
+
+        .width-44 {
+            width: 44%;
+        }
+
+        /* 모바일 반응형 처리 */
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 10px 5px;
+            }
+            .container {
+                padding: 15px 10px;
+            }
+            h1 {
+                font-size: 1.4rem;
+            }
+            h2 {
+                font-size: 1.1rem;
+            }
+            .info-table th, .info-table td {
+                display: block;
+                width: 100%;
+            }
+            .info-table th {
+                background-color: #e9ecef;
+            }
+            .main-table, .main-table tbody, .main-table tr, .main-table td, .main-table th {
+                display: block;
+                width: 100%;
+            }
+            .main-table thead {
+                display: none;
+            }
+            .main-table tr {
+                margin-bottom: 20px;
+                border: 2px solid var(--secondary-color);
+                border-radius: 4px;
+            }
+            .dept-name {
+                background-color: var(--secondary-color) !important;
+                color: white !important;
+                text-align: left !important;
+                font-size: 1.05rem;
+            }
+            .main-table td::before {
+                content: attr(data-label);
+                display: block;
+                font-weight: bold;
+                color: var(--point-color);
+                margin-bottom: 5px;
+                border-bottom: 1px dashed var(--border-color);
+                padding-bottom: 3px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>2026학년도 1학기 학교교육과정운영 평가 협의회 회의록</h1>
+
+    <table class="info-table">
+        <tr>
+            <th>일시</th>
+            <td>2026. 7. 15. 수요일 15:00~</td>
+        </tr>
+        <tr>
+            <th>장소</th>
+            <td>과학실</td>
+        </tr>
+        <tr>
+            <th>참석자</th>
+            <td>교장, 교감, 행정실장, 담임, 교과전담. 특수, 돌봄, 방과후 실무원, 유치원</td>
+        </tr>
+        <tr>
+            <th>협의내용</th>
+            <td>2026. 1학기 학교교육과정 운영 평가 2학기 교육과정 운영 논의</td>
+        </tr>
+    </table>
+
+    <h2>&lt;2026학년도 협의 내용&gt;</h2>
+    <ul class="content-list">
+        <li>2학기 '우리가 만드는 잔치 한마당'은 학생들이 주가 되는 축제로 계획하되 학부모 참관도 함께 진행</li>
+        <li>PC노후화(내용년수 경과)로 사용 빈도가 높은 PC순으로 2학기 중 2대(도움반, 방과후실무원)교체 예정</li>
+        <li>2학기 승마교육은 악양 승마장 지붕공사가 완료됨으로 10월~11월 날씨에 따른 변화 없이 진행될 예정</li>
+        <li>계절스포츠 활동은 도시 문화 체험과 합쳐서 1일 체험학습으로 계획 고려</li>
+        <li>체육부 교구 구입 물품 중 노후화 되거나 필요 물품 2학기 중 구입 예정</li>
+        <li>2027학년도 수학여행은 함안 공동교육과정 진행 과정을 지켜보고 예약을 진행</li>
+        <li>빅밴드(방과후 및 문화예술동아리)활동은 학생수 감소에 따라 (1안: 악기를 1개만 하는 방안, 2안: 악기 가짓수를 줄이는 방안, 3안: 난타 등 종목을 바꾸는 방안) 중 학부모 설문 결과 후 의견을 수렴하여 결정 예정</li>
+        <li>환경교육(텃밭)활동으로 옥수수 수확은 7월 4주차 시간 중 폭염 안내가 없는 아침을 활용하여 수확</li>
+        <li>교육활동 사진은 학교 WORKS내 공용드라이브-2026학년도-2026학년도 행사 사진에 정리</li>
+        <li>2학기 국악 수업은 1~2학년: 수요일, 3~4학년: 목요일. 5~6학년: 금요일 3~4교시. 총 66시간 진행</li>
+        <li>연간교육활동 일자는 계획된 일자에 진행할 수 있도록 하면 좋겠음.</li>
+        <li>변화하는 시대에 대응할 수 있는 역량기르기</li>
+    </ul>
+
+    <h2>부서 및 학년별 평가 및 개선방안</h2>
+    <table class="main-table">
+        <thead>
+            <tr>
+                <th style="width: 12%;">부서 및 학년</th>
+                <th style="width: 44%;">2026학년 1학기 업무 평가(일반화 방안)</th>
+                <th style="width: 44%;">2026학년 2학기 개선방안</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="dept-name">학부모회<br>기초학력<br>학맞통<br>학예행사<br>(1학년)</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆ 학부모회
+-학부모회 조직 및 교외 교육청 연수 안내
+
+◆ 기초학력
+-두드림학교 4월부터 지속적으로 지도 운영
+-두드림 운영비 추가 예산 신청 및 선정 (학습지원: 160만원, 건강지원: 120만원)
+-수요일 6교시 기초학습 지도(3~6학년)
+
+◆ 교육복지 안전망 신청
+- 즉시지원 4명, 심층지원 1명
+
+◆ 프뢰벨 장학생 신청 및 선정
+- 2학년 1명</td>
+                <td data-label="2026학년 2학기 개선방안)">◆ 학부모회
+-1학기 교육과정 학부모 만족도 조사를 토대로 의견 수렴
+
+◆ 기초학력
+-2학기에도 계속해서 기초학습 프로그램 운영 예정
+-1. 2학년에서 두드림학교가 필요한 경우 지원대상으로 선정하여 프로그램 운영 가능
+
+◆ 교육복지 안전망 신청
+-예산이 고갈되기 전 지원이 필요한 학생 9월에 신청하기
+
+◆ 학예회
+-개학하고 즉시 우리가 만드는 잔치 한마당을 계획하여 운영 준비</td>
+            </tr>
+            <tr>
+                <td class="dept-name">정보<br>(2학년)</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆ 정보화기기 관련 지원을 교무실로부터 많이 받아 실시간 잘 대응할 수 있었음.
+◆ 아이톡톡 및 아이북을 수업에 적극적으로 활용함. 아이북 고장 시 리퍼노트북으로 교체 받아 사용함. 전체적으로 성능이 느림
+◆ 정보보호연수 전교직원 이수 완료
+정보통신윤리교육 교원 다수 이수 완료
+◆ 코딩교육 1학기 10시간(수요일 6교시) 5,6학년 대상으로 실시함.
+◆ 1.4학년 대상 미디어이용진단검사 실시(4학년 1명 인터넷이용주의군으로 상담실시함)</td>
+                <td data-label="2026학년 2학기 개선방안)">PC 교체 필요
+(내용년수 경과 PC 2018년 4대, 2019년 4대. 2020년 4대 이중 사용빈도가 높은 PC 2대 교체 필요)
+
+◆ 2학기도 10시간 실시할 예정</td>
+            </tr>
+            <tr>
+                <td class="dept-name">교무부<br>(3학년)</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆ 교직원들의 협조와 원활한 소통으로 무리없이 진행되었음.
+◆ 현장학습을 할 때 협력이 잘 이루어짐</td>
+                <td data-label="2026학년 2학기 개선방안)">현행대로 유지</td>
+            </tr>
+            <tr>
+                <td class="dept-name">인성생활<br>(4학년)</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆ 학생생활규정 개정 학부모 홍보 및 학생 안내가 잘 이루어도록, 특히 개정된 개별학생교육지원, 학내 스마트기기사용 규칙의 지속적 지도 필요
+◆ 학교폭력예방캠페인 - 학생회주도로 운영함.
+◆ 학생, 학부모 수시상담실시 - 상담효과가 좋음.
+학교폭력실태조사 실시 피·가해 내용 없음. 학급에서 잘 지도해주셔서 또 한 학기를 평화롭게 넘깁니다.
+◆ 학생자살예방계획 및 생명존중교육주간 운영, 사회정서교육 실시 학생자살관련 심각성이 높아지고 있어 연수 등도 자주 실시되 고 있음. 학생들의 우울감, 정서적 안정에 지속적으로 관심을 가져야겠음.</td>
+                <td data-label="2026학년 2학기 개선방안)">학교폭력예방캠페인 2학기에도 학생회주도로 운영할 예정
+◆ 생활안전, 교통안전 꾸준히 홍보
+학생생활에 관심을 가지고 관찰하고, 적극 상담하여 학교폭력예방, 정서적 어려움 선제적 발굴</td>
+            </tr>
+            <tr>
+                <td class="dept-name">체육/방송<br>(5학년)</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆학생승마체험교육
+- 1학기에는 날씨(더위, 우천) 때문에 불편한 경우가 종종 있었음.
+학생 단체티셔츠 구입
+- 기능성 반팔티셔츠 구입하여 활용 중임.
+◆월촌-법수 공동교육과정 어울림 한마당
+월촌초와 종목 등 잘 협의하여 운영함.
+◆학교스포츠클럽 운영(한궁)
+반별로 활동 및 교내 리그 실시함.
+계절 스포츠 활동
+전교생 스케이트 체험 다녀옴.
+학생다모임
+2학기에도 지속 운영 예정.
+◆체육교구관리
+남는 예산으로 필요한 체육교구 구입 예정.</td>
+                <td data-label="2026학년 2학기 개선방안)">◆학생승마체험교육
+악양승마장 지붕공사가 완료됨에 따라 2학기에는 날씨에 따른 불편함 없이 운영 가능함.
+◆학생 단체티셔츠 구입
+내년에도 예산 확보하여 구입하면 좋겠음.
+◆월촌-법수 공동교육과정 어울림 한마당
+내년 27.4.30.(금) 날짜로 업체 예약함.
+◆학교스포츠클럽 운영(한궁)
+교내 리그에서 단체전 등 다양 방법 활용.
+◆계절 스포츠 활동
+내년에도 동일하게 할지 다른 종목으로 변경할지 의논 필요함.
+◆학생다모임
+다모임+자율동아리(4개 부서) 운영함.
+◆체육교구관리
+파손되거나 부족한 체육교구 일부 있음.</td>
+            </tr>
+            <tr>
+                <td class="dept-name">독서교육부<br>(6학년)</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆ 독서교육
+독서 교육 계획 수립 및 운영
+1학기 학년별 한책 읽기 도서 및 도서관 도서구입
+도서관 행사 실시
+도서위원 선정하여 도서 대출
+독서 우수 어린이 선정(7월 중 예정) - 독서어린이 우수선정
+◆ 환경교육
+- 환경교육계획 수립
+- 학교 텃밭 가꾸기
+환경주간 교육계획 수립 및 추진
+우유갑 재활용하여 쓰레기봉투 교환 배부
+◆ 빅밴드 오케스트라
+문화 예술동아리 계획 수립 및 운영
+◆교원연수
+공문 공람 및 메시지 안내
+◆ 수학여행
+수학여행 학생 만족도 조사(학생) 결과 98.75%로 만족도가 높았음.</td>
+                <td data-label="2026학년 2학기 개선방안)">◆ 독서교육
+2학기 도서구입 및 도서관 행사
+◆ 환경교육
+- 지속적인 지도
+◆ 밴드 오케스트라
+함안 초중음악회 참가 예정(10.30.)
+학예회 참가
+◆ 수학여행
+2027학년도 수요 조사 결과에 따라(제주권 7명 중 7명, 2박 3일 17명 중 7명) 2학기 중 업체 예약 예정</td>
+            </tr>
+            <tr>
+                <td class="dept-name">연구부<br>(과학영어)</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆ 습지학교
+1학기 체험학습 사진 웍스에 만들어둔 폴더에 정리
+예산은 간식비 10만원 준비물품 35만원 협의회비 4만원 있음.
+다른 관련 활동 있으면 추천 부탁드림.
+◆ 전문적 학습 공동체
+- 운영물품비 24만원: 원하시는 사용 방안에 따라 사용가능함(2025학년도-도서 구입)
+◆ 융합교육 클럽
+- 준비물비는 모두 소진, 도서 구입은 2학기 융합교육(환경)에 관련 서적 구입 예정
+- 학년에서 활동 사진 웍스에 정리 부탁드립니다.
+◆ 영어 원어민 수업
+2학기에는 호암초만 수업하심으로 오시지 않음.</td>
+                <td data-label="2026학년 2학기 개선방안)">◆ 학교 자율시간
+2학기에 4. 6학년 실시
+예산이 따로 배정되어 있지는 않지만 자율학교 예산에서 학습자료 구입이 50만원 있으니 필요하시면 요청
+2학기 10월경 2차 플로깅 예정
+2학기 평가 계획에 학자시 내용 포함(계획서 참고)
+◆ 2학기 평가 계획
+영어, 수학 평가 방법으로 선택형 지양 실기평가 입력시 구체적으로 평가 방법 기술(가창. 기악(교수평기 컨설팅 내용)
+창체 평가시 관찰평가라면 체크리스트 추가
+학업성적관리 규정
+부정행위자 관련 구체적 규정, 이의 신청 처리, 평가 미참여자 처리 규정 추가
+원격 수업시 평가 방안 추가
+국악 수업
+2학기 66시간(학년 군별 22시간 음악 수업) 실시 예정(현재 강사 배치됨)
+도자기 만들기 수업 결과는 방학전 도착예정</td>
+            </tr>
+            <tr>
+                <td class="dept-name">특수·방송<br>다문화</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆ 특수교육
+특수교육 대상자의 개별적인 특성과 수준을 고려하여 교육과정과 연계한 다양한 학습 및 체험활동을 계획·운영하였으며, 학생들의 흥미와 참여를 높이는 수업을 실시하였음. 또한 기본생활습관과 사회적응능력 향상을 위한 생활중심 교육을 지속적으로 실시하여 학생들이 일상생활에서 필요한 기능을 익히고 실천하는 데 도움이 되었음.
+◆ 방송
+강당의 무선 마이크 장치인 채널 수신기의 오작동으로 교체 하였음.
+◆ 다문화
+교육청 지원 무료 교육에 선정되지 못하여 참여가 어려웠으므로, 대체 가능한 교육 프로그램을 찾아 참여하고자 함.</td>
+                <td data-label="2026학년 2학기 개선방안)">◆ 특수교육
+학생의 개별 특성과 교육적 요구를 지속적으로 반영한 맞춤형 개별화 교육과정을 운영하고, 생활중심 교육과 다양한 체험활동을 통해 자기주도성과 사회적응능력을 향상시킬 수 있도록 지원할 것임. 또한 가정 및 통합학급과의 협력을 강화하여 교육의 연속성과 일반화를 높이고자 함.
+◆ 방송
+방송실 장비를 수시로 점검·관리하고, 학교 행사 운영이 원활하게 이루어질 수 있도록 적극 지원하겠음.</td>
+            </tr>
+            <tr>
+                <td class="dept-name">보건</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆ 학생 건강상태 조사로 학교 내 요보호 대상 및 미세먼지 민감군 학생을 파악
+요보호 아동의 건강 상태 지속적 관리 실시
+◆ 매월 보건소식과 감염병 예방 가정통신문을 배부.
+◆ 보건실 비상약품 및 감염병 예방 물품을 구입·관리하고, AED(자동심장충격기)를 매월 점검
+◆ 교직원 결핵 검사 및 예방 연수를 실시
+◆ 1·4학년 학생 대상 건강검진 및 구강검진을 실시 안내하고, 전교생 신체발달 및 시력검사를 실시
+◆ 흡연예방 금연실천학교 운영, 금연 골든벨과 흡연예방 교육주간을 진행(금연홍보물품 전시)
+◆ 1·4학년 정서행동 특성검사 실시</td>
+                <td data-label="2026학년 2학기 개선방안)">하반기 비상약품 및 감염병 예방 물품을 추가 구입하고, AED 소용(10)년수기간 임박하여 구매 예정
+교직원 결핵 검진 완료를 확인하고, 지속적인 건강관리와 예방 교육을 이어갈 예정임.
+건강검진 결과에 따른 안내장을 배부하여 학생 건강 관리를 강화.</td>
+            </tr>
+            <tr>
+                <td class="dept-name">유치원</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆ 유아·놀이중심교육과정 운영이 원활히 이루어짐
+◆ 찾아오는 체험활동 및 소규모유치원 협동 현장체험학습이 다양하게 이루어져 유아들이 다양한 경험을 할 수 있었음
+◆ 학부모 요구를 반영한 방과후과정(돌봄)을 운영함 (긴급돌봄 수요조사를 통한 학부모 요구 반영 등)
+◆ 교외체험학습 관련 미인정결석 유아(외국인 가정 유아)관리에 소홀함</td>
+                <td data-label="2026학년 2학기 개선방안)">미인정결석 유아 철저한 관리가 요구됨</td>
+            </tr>
+            <tr>
+                <td class="dept-name">행정실</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆ 제19기 학교운영위원 구성
+◆ (환경부주관) 어린이활동공간 현장조사(도서실)
+◆ 통학노선 선정위원회 개최
+◆ 교육공무직원 급여통합 시행 사전 준비
+인사기록 및 복무자료 점검 및 정비</td>
+                <td data-label="2026학년 2학기 개선방안)">교실리모델링 및 공사 시 어린이활동공간에 대한 환경안전관리기준 철저히 확인
+검사 결과 부적합시 조치 예정
+◆ 2026년 산업안전관리 추진
+정기위험성평가(위험요인 조사:12건)
+- 근골격계질환 유해요인 조사 실시
+물질안전보건교육
+◆ 위험성 평가 시 발견된 위험요인 및 근골격계질환 유해요인을 제거하여 산업재해 예방
+◆ 본관동 후면 외벽개선 공사
+◆ 품의시 인터넷 최저가 적용 금지
+학습준비물 및 해당사업의 지침에 따라 집행 금지 항목 반드시 확인
+◆ 온라인 쇼핑몰 적립포인트 활용
+도서 및 교구구입을 위한 누적 적립포인트 소멸 전에 사용하여 예산 절감</td>
+            </tr>
+            <tr>
+                <td class="dept-name">돌봄</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">초1~2학년 특기·적성 프로그램 운영
+◆ 학기 중 영어놀이, 책으로 쑥쑥, 오카리나 운영
+◆ 방학 중에는 전교생 대상으로 운영
+◆ 과목은 책으로 쑥쑥, 창의미술, 풍물놀이, 음악 줄넘기, k-pop댄스 주 2시간씩 1.3학년. 4.6학년으로 나누어 수업함.
+◆ 돌봄, 방과후 자체 만족도 조사 결과 만족도 98%로 이상으로 매우 높음</td>
+                <td data-label="2026학년 2학기 개선방안)">◆ 2학기에도 동일하게 운영 예정
+2학기 특기적성 강사 공개수업 예정.</td>
+            </tr>
+            <tr>
+                <td class="dept-name">방과후</td>
+                <td data-label="2026학년 1학기 업무 평가(일반화 방안)">◆ 활동공개 후 설문지에 예체능 위주의 수업을 요함.</td>
+                <td data-label="2026학년 2학기 개선방안)"></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
